@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "655292871292",
+    "project_id": "kasir-penjualan-sembako",
+    "storage_bucket": "kasir-penjualan-sembako.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:655292871292:android:0b1c17d85623579e1a0ff9",
+        "android_client_info": {
+          "package_name": "com.example.kasir_sembako"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSNXV7m-B4xzlweZFEBlXHmu6mgHVlrB8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
